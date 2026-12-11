@@ -140,19 +140,19 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-6 text-center card-hover">
                     <div class="text-emerald-700 font-bold text-lg">মোট বাৎসরিক আয়</div>
-                    <div class="text-3xl md:text-4xl font-extrabold text-emerald-800 mt-2">৳ ৪,৮৫,০০০/-</div>
+                    <div class="text-3xl md:text-4xl font-extrabold text-emerald-800 mt-2">৳ 0,00,০০০/-</div>
                     <div class="text-xs text-emerald-600 mt-2">সকল দান ও কালেকশন বাবদ</div>
                 </div>
 
                 <div class="bg-rose-50 border-2 border-rose-200 rounded-2xl p-6 text-center card-hover">
                     <div class="text-rose-700 font-bold text-lg">মোট বাৎসরিক ব্যয়</div>
-                    <div class="text-3xl md:text-4xl font-extrabold text-rose-700 mt-2">৳ ৩,৬২,৫০০/-</div>
+                    <div class="text-3xl md:text-4xl font-extrabold text-rose-700 mt-2">৳ 0,00,0০০/-</div>
                     <div class="text-xs text-rose-600 mt-2">মসজিদ পরিচালনা ও উন্নয়ন বাবদ</div>
                 </div>
 
                 <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-6 text-center card-hover">
                     <div class="text-amber-800 font-bold text-lg">বর্তমান অবশিষ্ট তহবিল</div>
-                    <div class="text-3xl md:text-4xl font-extrabold text-amber-700 mt-2">৳ ১,২২,৫০০/-</div>
+                    <div class="text-3xl md:text-4xl font-extrabold text-amber-700 mt-2">৳ 0,00,0০০/-</div>
                     <div class="text-xs text-amber-700 mt-2">মসজিদ ফান্ডে জমা আছে</div>
                 </div>
             </div>
